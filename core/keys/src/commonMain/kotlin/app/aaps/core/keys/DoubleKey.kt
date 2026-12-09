@@ -233,7 +233,7 @@ enum class DoubleKey(
         key = "autoISF_max",
         defaultValue = 1.0,
         min = 1.0,
-        max = 3.0,
+        max = 4.0,
         title = KeysStrings.pref_title_autoisf_max,
         summary = KeysStrings.openapsama_autoISF_max_summary,
         defaultedBySM = true,
